@@ -2,7 +2,19 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Table mobile pour la CNC</title><style>
 :root{font-family:system-ui,-apple-system,Arial,sans-serif;color:#213044;background:#f2f5f8}*{box-sizing:border-box}body{margin:0}main{max-width:1000px;margin:auto;padding:28px 20px 60px}a{color:#235d99}header,section{background:white;border:1px solid #dce4ec;border-radius:12px;padding:24px;margin-bottom:18px}h1{font-size:clamp(28px,5vw,40px);margin:10px 0}h2{font-size:21px;margin:0 0 12px}p,li{line-height:1.55}.stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.stats span{background:#edf3f7;border-radius:8px;padding:10px 14px}.notice{background:#fff5df;border-left:4px solid #cc9330;padding:12px}.drawing{width:100%;height:auto;max-height:620px;display:block;margin:10px auto}button{font:inherit;padding:9px 14px}.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}.swatch{display:inline-block;width:14px;height:14px;vertical-align:middle;border-radius:2px}.small{color:#536579;font-size:14px}@page{size:A4 portrait;margin:12mm}@media print{body{background:white;font-size:10pt}main{padding:0}header,section{border:0;border-radius:0;padding:0;margin:0 0 6mm}section{break-inside:avoid}.no-print{display:none}.drawing{max-height:125mm}}
-</style></head><body><main>
+
+.cnc-site-nav{font:15px/1.35 system-ui,-apple-system,Arial,sans-serif;
+ background:#213044;color:#fff;padding:12px 18px;margin:0 0 18px;
+ border-radius:10px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.cnc-site-nav .cnc-site-brand{font-weight:700;color:white;white-space:nowrap}
+.cnc-site-nav .cnc-site-links{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.cnc-site-nav a{display:inline-block;color:#fff;background:transparent;border:0;
+ border-radius:6px;padding:8px 10px;margin:0;text-decoration:none;font-size:15px}
+.cnc-site-nav a:hover,.cnc-site-nav a:focus-visible{background:#465b71;text-decoration:underline}
+.cnc-site-nav a[aria-current="page"]{background:#fff;color:#213044;font-weight:700}
+@media(max-width:600px){.cnc-site-nav{gap:6px;padding:10px 12px}.cnc-site-nav a{padding:7px 8px}}
+@media print{.cnc-site-nav{display:none!important}}
+</style><nav class="cnc-site-nav" aria-label="Navigation principale"><span class="cnc-site-brand">CNC 1220</span><div class="cnc-site-links"><a href="../index.html">Accueil</a><a href="../exports/gabarits_A4/index.html">Gabarits A4</a><a href="../exports/gabarits_A4/plan_debit.html">Grands panneaux</a><a href="../plans_decoupe/index.html">Plan de découpe</a><a href="proposition_table.html" aria-current="page">Table mobile</a></div></nav></head><body><main>
 <header><nav class="no-print"><a href="../plans_decoupe/index.html">← Plan de découpe des panneaux</a> · <a href="../exports/gabarits_A4/index.html">Gabarits des pièces</a></nav><h1>Une table mobile pour la CNC</h1><p>Une proposition simple : poser la grande chute de MDF sur un cadre en tubes carrés galvanisés, avec quatre pieds et quatre roulettes.</p><div class="stats"><span>Chute : <strong>environ 1,22 × 1,22 m</strong></span><span>Cadre : <strong>environ 1,22 × 1,14 m</strong></span><span>Dessus de table : <strong>environ 80 cm</strong></span></div><button class="no-print" onclick="window.print()">Imprimer cette page</button></header>
 <section><h2>La table complète</h2><p>Une vue en perspective de la table seule : le panneau MDF est posé sur le cadre métallique ; les quatre pieds sont reliés en bas et reposent sur quatre roulettes.</p>
 <svg class="drawing" viewBox="0 0 1000 670" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="table-title table-desc">
