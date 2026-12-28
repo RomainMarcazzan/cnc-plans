@@ -4,6 +4,40 @@
 :root{font-family:system-ui,-apple-system,Arial,sans-serif;color:#213044;background:#f2f5f8}*{box-sizing:border-box}body{margin:0}main{max-width:1000px;margin:auto;padding:28px 20px 60px}a{color:#235d99}header,section{background:white;border:1px solid #dce4ec;border-radius:12px;padding:24px;margin-bottom:18px}h1{font-size:clamp(28px,5vw,40px);margin:10px 0}h2{font-size:21px;margin:0 0 12px}p,li{line-height:1.55}.stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.stats span{background:#edf3f7;border-radius:8px;padding:10px 14px}.notice{background:#fff5df;border-left:4px solid #cc9330;padding:12px}.drawing{width:100%;height:auto;max-height:620px;display:block;margin:10px auto}button{font:inherit;padding:9px 14px}.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}.swatch{display:inline-block;width:14px;height:14px;vertical-align:middle;border-radius:2px}.small{color:#536579;font-size:14px}@page{size:A4 portrait;margin:12mm}@media print{body{background:white;font-size:10pt}main{padding:0}header,section{border:0;border-radius:0;padding:0;margin:0 0 6mm}section{break-inside:avoid}.no-print{display:none}.drawing{max-height:125mm}}
 </style></head><body><main>
 <header><nav class="no-print"><a href="../plans_decoupe/index.html">← Plan de découpe des panneaux</a> · <a href="../exports/gabarits_A4/index.html">Gabarits des pièces</a></nav><h1>Une table mobile pour la CNC</h1><p>Une proposition simple : poser la grande chute de MDF sur un cadre en tubes carrés galvanisés, avec quatre pieds et quatre roulettes.</p><div class="stats"><span>Chute : <strong>environ 1,22 × 1,22 m</strong></span><span>Cadre : <strong>environ 1,22 × 1,14 m</strong></span><span>Dessus de table : <strong>environ 80 cm</strong></span></div><button class="no-print" onclick="window.print()">Imprimer cette page</button></header>
+<section><h2>La table complète</h2><p>Une vue en perspective de la table seule : le panneau MDF est posé sur le cadre métallique ; les quatre pieds sont reliés en bas et reposent sur quatre roulettes.</p>
+<svg class="drawing" viewBox="0 0 1000 670" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">Table mobile en tubes galvanisés</title><desc id="table-desc">Vue en perspective montrant le plateau MDF, les quatre pieds, le cadre bas et quatre roulettes. Dessin schématique sans la CNC.</desc>
+<defs><linearGradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#e4ebee"/><stop offset=".48" stop-color="#a2b1ba"/><stop offset="1" stop-color="#70818a"/></linearGradient><linearGradient id="mdf" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e8cb9a"/><stop offset="1" stop-color="#c99e6e"/></linearGradient></defs>
+<ellipse cx="506" cy="590" rx="385" ry="43" fill="#dce4e8" opacity=".7"/>
+<!-- Pied arrière puis traverses basses, visibles à travers le châssis. -->
+<g stroke="#536671" stroke-width="3" stroke-linejoin="round">
+<path d="M533 118 L552 113 L552 378 L533 384 Z" fill="url(#metal)"/>
+<path d="M192 406 L207 398 L552 330 L552 346 L207 416 L192 421 Z" fill="url(#metal)"/>
+<path d="M552 330 L838 438 L838 454 L552 346 Z" fill="#83949c"/>
+<path d="M192 406 L451 513 L451 530 L192 421 Z" fill="#889aa4"/>
+<path d="M451 513 L838 438 L838 454 L451 530 Z" fill="url(#metal)"/>
+<!-- Diagonale de contreventement arrière, attachée aux montants. -->
+<path d="M220 390 L513 144 L523 150 L230 407 Z" fill="#aebbc2"/>
+<!-- Pieds gauche, droit et avant. -->
+<path d="M184 184 L205 178 L205 449 L184 455 Z" fill="url(#metal)"/><path d="M205 178 L214 184 L214 445 L205 449 Z" fill="#6d808b"/>
+<path d="M826 215 L847 208 L847 479 L826 486 Z" fill="url(#metal)"/><path d="M847 208 L856 214 L856 475 L847 479 Z" fill="#6d808b"/>
+<path d="M440 294 L461 288 L461 552 L440 559 Z" fill="url(#metal)"/><path d="M461 288 L470 294 L470 548 L461 552 Z" fill="#6d808b"/>
+<!-- Bord des quatre tubes supérieurs, sous le plateau. -->
+<path d="M177 169 L538 99 L538 117 L177 187 Z" fill="url(#metal)"/><path d="M538 99 L847 202 L847 220 L538 117 Z" fill="#80929c"/>
+<path d="M177 169 L449 277 L449 295 L177 187 Z" fill="#82949f"/><path d="M449 277 L847 202 L847 220 L449 295 Z" fill="url(#metal)"/>
+</g>
+<!-- Panneau MDF plein, sans CNC. -->
+<path d="M160 153 L540 78 L862 187 L452 271 Z" fill="url(#mdf)" stroke="#86623f" stroke-width="4" stroke-linejoin="round"/>
+<path d="M160 153 L452 271 L452 285 L160 167 Z" fill="#b78c5d" stroke="#86623f" stroke-width="3"/>
+<path d="M452 271 L862 187 L862 201 L452 285 Z" fill="#c19868" stroke="#86623f" stroke-width="3"/>
+<!-- Roulettes à patin intégré représentées schématiquement. -->
+<g stroke="#4f5c64" stroke-width="3">
+<g transform="translate(539 378)"><rect x="-14" y="0" width="29" height="12" rx="2" fill="#a4b1b8"/><path d="M-10 12 V25 L0 33 L10 25 V12" fill="#bac6cc"/><ellipse cx="0" cy="31" rx="13" ry="17" fill="#343f47"/><circle cx="0" cy="31" r="5" fill="#bac6cc"/><path d="M16 12 V32 H27" fill="none"/><rect x="22" y="31" width="12" height="5" fill="#697c86"/></g>
+<g transform="translate(195 454)"><rect x="-14" y="0" width="29" height="12" rx="2" fill="#a4b1b8"/><path d="M-10 12 V25 L0 33 L10 25 V12" fill="#bac6cc"/><ellipse cx="0" cy="31" rx="13" ry="17" fill="#343f47"/><circle cx="0" cy="31" r="5" fill="#bac6cc"/><path d="M16 12 V32 H27" fill="none"/><rect x="22" y="31" width="12" height="5" fill="#697c86"/></g>
+<g transform="translate(838 485)"><rect x="-14" y="0" width="29" height="12" rx="2" fill="#a4b1b8"/><path d="M-10 12 V25 L0 33 L10 25 V12" fill="#bac6cc"/><ellipse cx="0" cy="31" rx="13" ry="17" fill="#343f47"/><circle cx="0" cy="31" r="5" fill="#bac6cc"/><path d="M16 12 V32 H27" fill="none"/><rect x="22" y="31" width="12" height="5" fill="#697c86"/></g>
+<g transform="translate(451 558)"><rect x="-14" y="0" width="29" height="12" rx="2" fill="#a4b1b8"/><path d="M-10 12 V25 L0 33 L10 25 V12" fill="#bac6cc"/><ellipse cx="0" cy="31" rx="13" ry="17" fill="#343f47"/><circle cx="0" cy="31" r="5" fill="#bac6cc"/><path d="M16 12 V32 H27" fill="none"/><rect x="22" y="31" width="12" height="5" fill="#697c86"/></g></g>
+<g font-family="system-ui,Arial,sans-serif" font-size="20" fill="#25384a"><text x="45" y="75">Plateau MDF</text><path d="M185 78 L285 132" stroke="#607788" stroke-width="2" fill="none"/><text x="675" y="80">Cadre galvanisé</text><path d="M730 91 L820 220" stroke="#607788" stroke-width="2" fill="none"/><text x="640" y="614">4 roulettes avec patin</text><path d="M670 595 L835 523" stroke="#607788" stroke-width="2" fill="none"/></g>
+</svg><p class="small">Dessin de principe : il montre l’agencement, pas les détails de fixation ni un plan à l’échelle. Le modèle précis de roulette et la position des patins dépendront du matériel choisi.</p></section>
 <section><h2>Vue de dessus</h2><p>Le panneau repose sur le cadre. Les deux tubes intérieurs passent sous les deux longues traverses centrales de la CNC ; les tubes extérieurs soutiennent les traverses du pourtour.</p>
 <svg class="drawing" viewBox="-150 -170 1515 1570" role="img" aria-label="Chute MDF posée sur un cadre métallique avec renforts sous le bâti de la CNC">
 <rect x="0" y="0" width="1220" height="1220" fill="#f2d6a5" stroke="#263747" stroke-width="6"/>
