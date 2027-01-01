@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<rect width="100%" height="100%" fill="white"/>
+<defs><clipPath id="sheet-23-clip0"><rect x="10.0" y="97.39999999999998" width="273.5999999999999" height="92.60000000000002"/></clipPath></defs>
+<text x="10" y="12" font-family="Arial,sans-serif" font-size="2.6" fill="rgb(0,0,0)">Poutre du portique (dessus/dessous) 1237.2 × 92 × 16 mm — X=964.2 mm depuis le bord gauche ; bord inférieur</text>
+<polyline points="10,195 110,195" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="10,196 10,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="20,196 20,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="30,196 30,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="40,196 40,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="50,196 50,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="60,196 60,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="70,196 70,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="80,196 80,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="90,196 90,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="100,196 100,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="110,196 110,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<text x="10" y="200" font-family="Arial,sans-serif" font-size="2.2" fill="rgb(0,0,0)">100 mm — 1:1 — imprimer à 100 %</text>
+<polyline points="287,180 287,80" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="286,180 288,180" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="286,170 288,170" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="286,160 288,160" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="286,150 288,150" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="286,140 288,140" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="286,130 288,130" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="286,120 288,120" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="286,110 288,110" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="286,100 288,100" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="286,90 288,90" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<polyline points="286,80 288,80" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
+<text x="275" y="78" font-family="Arial,sans-serif" font-size="2" fill="rgb(0,0,0)">100 mm</text>
+<polyline points="183.95,179.9 183.938,179.73 183.904,179.563 183.847,179.402 183.768,179.251 183.67,179.111 183.553,178.986 183.421,178.879 183.275,178.79 183.119,178.722 182.954,178.676 182.785,178.653 182.615,178.653 182.446,178.676 182.281,178.722 182.125,178.79 181.979,178.879 181.847,178.986 181.73,179.111 181.632,179.251 181.553,179.402 181.496,179.563 181.462,179.73 181.45,179.9 181.462,180.07 181.496,180.237 181.553,180.398 181.632,180.549 181.73,180.689 181.847,180.814 181.979,180.921 182.125,181.01 182.281,181.078 182.446,181.124 182.615,181.147 182.785,181.147 182.954,181.124 183.119,181.078 183.275,181.01 183.421,180.921 183.553,180.814 183.67,180.689 183.768,180.549 183.847,180.398 183.904,180.237 183.938,180.07 183.95,179.9" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="273.8,143.7 273.788,143.34 273.753,142.982 273.694,142.627 273.613,142.276 273.508,141.932 273.381,141.595 273.233,141.267 273.063,140.95 272.873,140.644 272.663,140.352 272.435,140.074 272.189,139.811 271.926,139.565 271.648,139.337 271.356,139.127 271.05,138.937 270.733,138.767 270.405,138.619 270.068,138.492 269.724,138.387 269.373,138.306 269.018,138.247 268.66,138.212 268.3,138.2 267.94,138.212 267.582,138.247 267.227,138.306 266.876,138.387 266.532,138.492 266.195,138.619 265.867,138.767 265.55,138.937 265.244,139.127 264.952,139.337 264.674,139.565 264.411,139.811 264.165,140.074 263.937,140.352 263.727,140.644 263.537,140.95 263.367,141.267 263.219,141.595 263.092,141.932 262.987,142.276 262.906,142.627 262.847,142.982 262.812,143.34 262.8,143.7 262.812,144.06 262.847,144.418 262.906,144.773 262.987,145.124 263.092,145.468 263.219,145.805 263.367,146.133 263.537,146.45 263.727,146.756 263.937,147.048 264.165,147.326 264.411,147.589 264.674,147.835 264.952,148.063 265.244,148.273 265.55,148.463 265.867,148.633 266.195,148.781 266.532,148.908 266.876,149.013 267.227,149.094 267.582,149.153 267.94,149.188 268.3,149.2 268.66,149.188 269.018,149.153 269.373,149.094 269.724,149.013 270.068,148.908 270.405,148.781 270.733,148.633 271.05,148.463 271.356,148.273 271.648,148.063 271.926,147.835 272.189,147.589 272.435,147.326 272.663,147.048 272.873,146.756 273.063,146.45 273.233,146.133 273.381,145.805 273.508,145.468 273.613,145.124 273.694,144.773 273.753,144.418 273.788,144.06 273.8,143.7" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="-953.9,97.7 -953.9,189.7" stroke="rgb(0,0,0)" stroke-width="0.18" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="-953.9,189.7 283.3,189.7" stroke="rgb(0,0,0)" stroke-width="0.18" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="283.3,189.7 283.3,97.7" stroke="rgb(0,0,0)" stroke-width="0.18" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="283.3,97.7 -953.9,97.7" stroke="rgb(0,0,0)" stroke-width="0.18" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="183.95,107.5 183.938,107.33 183.904,107.163 183.847,107.002 183.768,106.851 183.67,106.711 183.553,106.586 183.421,106.479 183.275,106.39 183.119,106.322 182.954,106.276 182.785,106.253 182.615,106.253 182.446,106.276 182.281,106.322 182.125,106.39 181.979,106.479 181.847,106.586 181.73,106.711 181.632,106.851 181.553,107.002 181.496,107.163 181.462,107.33 181.45,107.5 181.462,107.67 181.496,107.837 181.553,107.998 181.632,108.149 181.73,108.289 181.847,108.414 181.979,108.521 182.125,108.61 182.281,108.678 182.446,108.724 182.615,108.747 182.785,108.747 182.954,108.724 183.119,108.678 183.275,108.61 183.421,108.521 183.553,108.414 183.67,108.289 183.768,108.149 183.847,107.998 183.904,107.837 183.938,107.67 183.95,107.5" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="267,143.7 269.6,143.7" stroke="rgb(0,0,0)" stroke-width="0.1" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="268.3,145 268.3,142.4" stroke="rgb(0,0,0)" stroke-width="0.1" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="181.4,179.9 184,179.9" stroke="rgb(0,0,0)" stroke-width="0.1" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="182.7,181.2 182.7,178.6" stroke="rgb(0,0,0)" stroke-width="0.1" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="181.4,107.5 184,107.5" stroke="rgb(0,0,0)" stroke-width="0.1" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="182.7,108.8 182.7,106.2" stroke="rgb(0,0,0)" stroke-width="0.1" fill="none" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="10.3,189.7 10.3,97.7" stroke="rgb(127,127,127)" stroke-width="0.12" fill="none" stroke-dasharray="2 2" clip-path="url(#sheet-23-clip0)"/>
+<polyline points="10.3,101.7 13.3,101.7" stroke="rgb(76,76,76)" stroke-width="0.1" fill="none"/>
+<text x="14.3" y="101.7" font-family="Arial,sans-serif" font-size="2" fill="rgb(76,76,76)">Trait gauche : 964.2 mm depuis le bord gauche</text>
+<text x="14.3" y="187.7" font-family="Arial,sans-serif" font-size="2" fill="rgb(76,76,76)">Aligner le bord inférieur tracé sur le panneau</text>
+<text x="275.18" y="144.39" font-family="Arial,sans-serif" font-size="2.3" fill="rgb(0,0,0)">Ø11</text>
+<text x="185.33" y="180.59" font-family="Arial,sans-serif" font-size="2.3" fill="rgb(0,0,0)">Ø2,5</text>
+<text x="185.33" y="108.19" font-family="Arial,sans-serif" font-size="2.3" fill="rgb(0,0,0)">Ø2,5</text>
+</svg>
