@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
 <rect width="100%" height="100%" fill="white"/>
 <defs><clipPath id="sheet-22-clip0"><rect x="10.0" y="97.39999999999998" width="273.5999999999999" height="92.60000000000002"/></clipPath></defs>
-<text x="10" y="12" font-family="Arial,sans-serif" font-size="2.6" fill="rgb(0,0,0)">Poutre du portique (dessus/dessous) 1237.2 × 92 × 16 mm — X=964.2 mm depuis le bord gauche ; bas Y=0</text>
+<text x="10" y="12" font-family="Arial,sans-serif" font-size="2.6" fill="rgb(0,0,0)">Poutre du portique (dessus/dessous) 1237.2 × 92 × 16 mm — X=964.2 mm depuis le bord gauche ; bord inférieur</text>
 <polyline points="10,195 110,195" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
 <polyline points="10,196 10,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
 <polyline points="20,196 20,194" stroke="rgb(0,0,0)" stroke-width="0.15" fill="none"/>
@@ -38,6 +38,6 @@
 <polyline points="10.3,189.7 10.3,97.7" stroke="rgb(127,127,127)" stroke-width="0.12" fill="none" stroke-dasharray="2 2" clip-path="url(#sheet-22-clip0)"/>
 <polyline points="10.3,101.7 13.3,101.7" stroke="rgb(76,76,76)" stroke-width="0.1" fill="none"/>
 <text x="14.3" y="101.7" font-family="Arial,sans-serif" font-size="2" fill="rgb(76,76,76)">Trait gauche : 964.2 mm depuis le bord gauche</text>
-<text x="14.3" y="187.7" font-family="Arial,sans-serif" font-size="2" fill="rgb(76,76,76)">Aligner ce bord sur le bord inférieur du panneau</text>
+<text x="14.3" y="187.7" font-family="Arial,sans-serif" font-size="2" fill="rgb(76,76,76)">Aligner le bord inférieur tracé sur le panneau</text>
 <text x="275.18" y="144.39" font-family="Arial,sans-serif" font-size="2.3" fill="rgb(0,0,0)">Ø11</text>
 </svg>
